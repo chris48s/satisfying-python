@@ -3,6 +3,11 @@ description: 'Output maximum and minimum python versions satisfying constraint f
 branding:
   icon: 'info'
   color: 'blue'
+inputs:
+  manifest-path:
+    description: "Path to pyproject.toml"
+    required: false
+    default: "./pyproject.toml"
 outputs:
   max:
     description: "Maximum satisfying python version"

@@ -19,3 +19,13 @@ Example usage:
   with:
     python-version: '${{ steps.python-versions.outputs.min }}'
 ```
+
+If `pyproject.toml` is in a subdirectory, pass `manifest-path` (defaults to `./pyproject.toml`):
+
+```yaml
+- name: Get python versions
+  uses: chris48s/satisfying-python@0.2.0
+  id: python-versions
+  with:
+    manifest-path: './subproject/pyproject.toml'
+```
